@@ -10,7 +10,9 @@
 
 <br><br>
 
-<img src="https://skillicons.dev/icons?i=php,js,dart,laravel,flutter,nextjs,mysql,postgres,sqlite,docker,git,github,postman,linux&perline=7&theme=dark" alt="PHP, JavaScript, Dart, Laravel, Flutter, Next.js, MySQL, PostgreSQL, SQLite, Docker, Git, GitHub, Postman, Linux" width="90%">
+<a href="https://github.com/icemtcha">
+  <img src="https://skillicons.dev/icons?i=php,js,dart,laravel,flutter,nextjs,mysql,postgres,sqlite,docker,git,github,postman,linux&perline=7&theme=dark" alt="tech stack" width="90%">
+</a>
 
 <br><br>
 
