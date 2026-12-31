@@ -1,4 +1,4 @@
-<img src="assets/game.svg" alt="icemtcha pixel game" width="100%">
+<img src="game.svg" alt="icemtcha pixel game" width="100%">
 
 ### tech stack
 
