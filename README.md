@@ -1,4 +1,4 @@
-<img src="assets/game.svg" alt="icemtcha" width="100%">
+<img src="game.svg" alt="icemtcha" width="100%">
 
 <div align="center">
 
