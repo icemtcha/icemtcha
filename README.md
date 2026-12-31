@@ -10,7 +10,7 @@
 
 <br><br>
 
-<a href="https://github.com/icemtcha">
+<a href="#">
   <img src="https://skillicons.dev/icons?i=php,js,dart,laravel,flutter,nextjs,mysql,postgres,sqlite,docker,git,github,postman,linux&perline=7&theme=dark" alt="tech stack" width="90%">
 </a>
 
